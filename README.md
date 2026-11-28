@@ -1,7 +1,7 @@
 # Sistema de Información de Inventario y Apoyo a la Decisión (DSS) — Catálogo de Laptops
 
 **App:** https://proyecto-sistemas-informacion-reporte.onrender.com
-**Repositorio:** https://github.com/Sergio-latorre/Proyecto_sistemas_informacion
+**Repositorio:** https://github.com/Sergio-latorre/Proyecto_Sistemas_Informaci-n_DSS/tree/main
 
 **Necesidad:** La organización requiere evaluar la disponibilidad de equipos, los precios promedio en dolares (USD) y la brecha frente al presupuesto máximo elegido por los usuarios por unidad según capacidad de RAM para apoyar decisiones de compra de los usuarios y ayudarles a comprar el mejor ordenado
 
